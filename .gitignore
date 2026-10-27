@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.db
+storage/
+.pytest_cache/
+logs/
+config.bat
+node_modules
